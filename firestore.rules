@@ -1,0 +1,39 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedIn() { return request.auth != null; }
+
+    match /users/{uid} {
+      allow read: if signedIn();
+      allow write: if request.auth.uid == uid;
+    }
+
+    match /follows/{id} {
+      allow read: if signedIn();
+      allow create: if request.resource.data.follower == request.auth.uid
+                    && id == request.auth.uid + '_' + request.resource.data.following;
+      allow delete: if resource.data.follower == request.auth.uid;
+    }
+
+    match /places/{placeId} {
+      allow read, create: if signedIn();
+      allow update: if signedIn()
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['ratingSum', 'ratingCount', 'priceSum']);
+    }
+
+    match /posts/{postId} {
+      allow read: if signedIn();
+      allow create: if request.resource.data.uid == request.auth.uid
+                    && request.resource.data.stars in [1, 2, 3, 4, 5]
+                    && request.resource.data.price >= 0;
+      allow update: if signedIn()
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['reactions', 'helpful']);
+      allow delete: if resource.data.uid == request.auth.uid;
+
+      match /{sub}/{uid} { // reactions and helpful votes: one doc per user
+        allow read: if signedIn();
+        allow write: if request.auth.uid == uid;
+      }
+    }
+  }
+}

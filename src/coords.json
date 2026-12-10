@@ -1,0 +1,487 @@
+{
+ "malad-east-khau-galli": {
+  "lat": 19.187186,
+  "lng": 72.857485,
+  "precision": "area"
+ },
+ "bansi-vada-pav": {
+  "lat": 19.179438,
+  "lng": 72.835906,
+  "precision": "road"
+ },
+ "vivek-snacks-corner": {
+  "lat": 19.187042,
+  "lng": 72.857341,
+  "precision": "area"
+ },
+ "shiv-misalpav-vadapav": {
+  "lat": 19.179616,
+  "lng": 72.858134,
+  "precision": "road"
+ },
+ "prajapati-vadapav-corner": {
+  "lat": 19.184274,
+  "lng": 72.834853,
+  "precision": "area"
+ },
+ "narmada-vada-pav-centre": {
+  "lat": 19.179168,
+  "lng": 72.835635,
+  "precision": "road"
+ },
+ "arvind-vadapav": {
+  "lat": 19.187227,
+  "lng": 72.85862,
+  "precision": "road"
+ },
+ "sunny-vada-pav": {
+  "lat": 19.197019,
+  "lng": 72.82218,
+  "precision": "road"
+ },
+ "mr-d-misal-pav": {
+  "lat": 19.185273,
+  "lng": 72.835852,
+  "precision": "area"
+ },
+ "kolhapur-bhau-pav-bhaji-centre": {
+  "lat": 19.185564,
+  "lng": 72.836143,
+  "precision": "area"
+ },
+ "ramchandra-gupta-pav-bhaji-wale": {
+  "lat": 19.185035,
+  "lng": 72.855334,
+  "precision": "area"
+ },
+ "bala-ka-dhaba": {
+  "lat": 19.195971,
+  "lng": 72.823879,
+  "precision": "road"
+ },
+ "aashvi-food-corner": {
+  "lat": 19.186047,
+  "lng": 72.836626,
+  "precision": "area"
+ },
+ "gupta-bhelpuri-house-liberty-garden": {
+  "lat": 19.185954,
+  "lng": 72.836533,
+  "precision": "area"
+ },
+ "jai-bajrang": {
+  "lat": 19.186308,
+  "lng": 72.836887,
+  "precision": "area"
+ },
+ "deepak-bhelpuri-house": {
+  "lat": 19.184335,
+  "lng": 72.826718,
+  "precision": "road"
+ },
+ "jaiswal-pani-puri": {
+  "lat": 19.185242,
+  "lng": 72.855541,
+  "precision": "area"
+ },
+ "balaji-dosa-centre": {
+  "lat": 19.184349,
+  "lng": 72.834928,
+  "precision": "area"
+ },
+ "kulal-udupi-corner": {
+  "lat": 19.186731,
+  "lng": 72.83731,
+  "precision": "area"
+ },
+ "saravana-dosa": {
+  "lat": 19.187207,
+  "lng": 72.852797,
+  "precision": "road"
+ },
+ "famous-idli-centre": {
+  "lat": 19.19687,
+  "lng": 72.822031,
+  "precision": "road"
+ },
+ "shankar-sandwich": {
+  "lat": 19.184106,
+  "lng": 72.834685,
+  "precision": "area"
+ },
+ "satish-sandwich-and-pizza-corner": {
+  "lat": 19.191014,
+  "lng": 72.832865,
+  "precision": "road"
+ },
+ "gupta-sandwich-corner": {
+  "lat": 19.185554,
+  "lng": 72.855853,
+  "precision": "area"
+ },
+ "jkg-famous-dabeli": {
+  "lat": 19.187381,
+  "lng": 72.85768,
+  "precision": "area"
+ },
+ "food-hub-momo": {
+  "lat": 19.186083,
+  "lng": 72.836662,
+  "precision": "area"
+ },
+ "keshav-momos": {
+  "lat": 19.185443,
+  "lng": 72.855742,
+  "precision": "area"
+ },
+ "qutuz-irani-tea-hotel": {
+  "lat": 19.184982,
+  "lng": 72.834332,
+  "precision": "road"
+ },
+ "apna-taste-corner": {
+  "lat": 19.186037,
+  "lng": 72.854817,
+  "precision": "road"
+ },
+ "tan-tan-falooda": {
+  "lat": 19.197235,
+  "lng": 72.822396,
+  "precision": "road"
+ },
+ "kandivali-mahavir-nagar-khau-gali": {
+  "lat": 19.198404,
+  "lng": 72.833013,
+  "precision": "road"
+ },
+ "misal-pav-patil-kolhapuri-thakur-village": {
+  "lat": 19.208758,
+  "lng": 72.866636,
+  "precision": "road"
+ },
+ "patil-kolhapuri-missal-corner-thakur-complex": {
+  "lat": 19.211128,
+  "lng": 72.864195,
+  "precision": "road"
+ },
+ "bhaucha-vada-pav-charkop": {
+  "lat": 19.207813,
+  "lng": 72.829358,
+  "precision": "road"
+ },
+ "missal-bowl-branch-2-mahavir-nagar": {
+  "lat": 19.198543,
+  "lng": 72.833152,
+  "precision": "road"
+ },
+ "kaka-vadapav-charkop": {
+  "lat": 19.20773,
+  "lng": 72.829275,
+  "precision": "road"
+ },
+ "shree-dutt-vada-pav-ekta-nagar": {
+  "lat": 19.204551,
+  "lng": 72.838949,
+  "precision": "area"
+ },
+ "jagtap-missal-thakur-village": {
+  "lat": 19.210527,
+  "lng": 72.869298,
+  "precision": "road"
+ },
+ "bhagat-vada-pav-center-jethava-nagar": {
+  "lat": 19.204551,
+  "lng": 72.838949,
+  "precision": "area"
+ },
+ "navdurga-vadapav-bhagat-colony": {
+  "lat": 19.205226,
+  "lng": 72.839624,
+  "precision": "area"
+ },
+ "bhagwati-pav-bhaji-iraniwadi": {
+  "lat": 19.2051,
+  "lng": 72.839498,
+  "precision": "area"
+ },
+ "swagat-pav-patties-pav-bhaji-center": {
+  "lat": 19.206918,
+  "lng": 72.841316,
+  "precision": "area"
+ },
+ "mum-mum-special-pav-bhaji-suresh": {
+  "lat": 19.204992,
+  "lng": 72.83939,
+  "precision": "area"
+ },
+ "mum-mum-special-pav-bhaji-ramesh": {
+  "lat": 19.204074,
+  "lng": 72.838472,
+  "precision": "area"
+ },
+ "pavbhaji-bistro-thakur-village": {
+  "lat": 19.20864,
+  "lng": 72.866518,
+  "precision": "road"
+ },
+ "jain-sweet-and-bhelpuri-house-kandivali-west": {
+  "lat": 19.204383,
+  "lng": 72.838781,
+  "precision": "area"
+ },
+ "sanghvis-chaat-parekh-nagar": {
+  "lat": 19.205196,
+  "lng": 72.839594,
+  "precision": "area"
+ },
+ "gupta-bhelpuri-and-snacks-mahavir-nagar": {
+  "lat": 19.212957,
+  "lng": 72.841364,
+  "precision": "road"
+ },
+ "ekta-chana-bhandar-charkop": {
+  "lat": 19.207453,
+  "lng": 72.828998,
+  "precision": "road"
+ },
+ "vk-snacks-corner-ashok-nagar": {
+  "lat": 19.19925,
+  "lng": 72.855627,
+  "precision": "road"
+ },
+ "gupta-panipuri-center-ganesh-nagar": {
+  "lat": 19.205046,
+  "lng": 72.839444,
+  "precision": "area"
+ },
+ "rasam-podi-kandivali-west": {
+  "lat": 19.205418,
+  "lng": 72.839816,
+  "precision": "area"
+ },
+ "ammas-benne-house-kandivali-west": {
+  "lat": 19.20648,
+  "lng": 72.840878,
+  "precision": "area"
+ },
+ "om-sai-dosa-center-thakur-village": {
+  "lat": 19.20892,
+  "lng": 72.866798,
+  "precision": "road"
+ },
+ "om-sai-dosa-centre-jethava-nagar": {
+  "lat": 19.204593,
+  "lng": 72.838991,
+  "precision": "area"
+ },
+ "nandu-dosa-dinner-mahavir-nagar": {
+  "lat": 19.198542,
+  "lng": 72.833151,
+  "precision": "road"
+ },
+ "sanju-frankie-ashok-nagar": {
+  "lat": 19.198886,
+  "lng": 72.855263,
+  "precision": "road"
+ },
+ "rf-snacks-thakur-complex": {
+  "lat": 19.21122,
+  "lng": 72.864287,
+  "precision": "road"
+ },
+ "the-paandaa-momos-mahavir-nagar": {
+  "lat": 19.198423,
+  "lng": 72.833032,
+  "precision": "road"
+ },
+ "rajubhai-dhoklawala-kandivali-west": {
+  "lat": 19.206299,
+  "lng": 72.843872,
+  "precision": "road"
+ },
+ "mangesh-vadapav-centre-borivali-west": {
+  "lat": 19.230098,
+  "lng": 72.847426,
+  "precision": "area"
+ },
+ "bhoomi-kolhapuri-borivali-west": {
+  "lat": 19.231109,
+  "lng": 72.848437,
+  "precision": "area"
+ },
+ "puneri-misal-1-borivali-east": {
+  "lat": 19.221585,
+  "lng": 72.859028,
+  "precision": "road"
+ },
+ "sitaram-tea-stall-borivali-east": {
+  "lat": 19.226396,
+  "lng": 72.861609,
+  "precision": "area"
+ },
+ "maitri-foods-eksar-borivali-west": {
+  "lat": 19.230686,
+  "lng": 72.848014,
+  "precision": "area"
+ },
+ "nashik-misal-house-ic-colony": {
+  "lat": 19.230134,
+  "lng": 72.847462,
+  "precision": "area"
+ },
+ "girgaon-katta-borivali-west": {
+  "lat": 19.229918,
+  "lng": 72.847246,
+  "precision": "area"
+ },
+ "godwa-borivali-west": {
+  "lat": 19.229297,
+  "lng": 72.846625,
+  "precision": "area"
+ },
+ "sarjenas-bombay-snack-exchange-borivali": {
+  "lat": 19.229924,
+  "lng": 72.847252,
+  "precision": "area"
+ },
+ "maa-anjani-pav-bhaji-center-borivali": {
+  "lat": 19.230971,
+  "lng": 72.848299,
+  "precision": "area"
+ },
+ "subhash-food-corner-borivali-west": {
+  "lat": 19.230068,
+  "lng": 72.847396,
+  "precision": "area"
+ },
+ "hari-om-subhash-pavbhaji-borivali": {
+  "lat": 19.230587,
+  "lng": 72.847915,
+  "precision": "area"
+ },
+ "gupta-bhelpuri-devki-nagar-borivali": {
+  "lat": 19.23056,
+  "lng": 72.847888,
+  "precision": "area"
+ },
+ "bharat-chana-and-bhelpuri-shimpoli": {
+  "lat": 19.22999,
+  "lng": 72.847318,
+  "precision": "area"
+ },
+ "janta-bhel-puri-corner-babhai-naka": {
+  "lat": 19.229939,
+  "lng": 72.847267,
+  "precision": "area"
+ },
+ "shreeji-malai-gola-borivali-west": {
+  "lat": 19.230554,
+  "lng": 72.847882,
+  "precision": "area"
+ },
+ "borivali-famous-dabeli-shanti-nagar": {
+  "lat": 19.230818,
+  "lng": 72.848146,
+  "precision": "area"
+ },
+ "dashrath-sandwiches-punjabi-lane": {
+  "lat": 19.230818,
+  "lng": 72.848146,
+  "precision": "area"
+ },
+ "rajendra-fast-food-punjabi-lane": {
+  "lat": 19.230914,
+  "lng": 72.848242,
+  "precision": "area"
+ },
+ "nandu-dosa-and-dinner-borivali-west": {
+  "lat": 19.228418,
+  "lng": 72.845746,
+  "precision": "area"
+ },
+ "namma-benne-house-borivali-west": {
+  "lat": 19.230593,
+  "lng": 72.847921,
+  "precision": "area"
+ },
+ "natural-dosa-borivali-east": {
+  "lat": 19.221602,
+  "lng": 72.859739,
+  "precision": "road"
+ },
+ "vijay-dosa-and-sandwich-corner-kastur-park": {
+  "lat": 19.229753,
+  "lng": 72.847081,
+  "precision": "area"
+ },
+ "shashwath-frankie-2-shimpoli": {
+  "lat": 19.228877,
+  "lng": 72.846205,
+  "precision": "area"
+ },
+ "anil-frankie-and-sandwich-kastur-park": {
+  "lat": 19.230107,
+  "lng": 72.847435,
+  "precision": "area"
+ },
+ "grab-some-momos-ic-colony": {
+  "lat": 19.229063,
+  "lng": 72.846391,
+  "precision": "area"
+ },
+ "shirkes-momos-chikuwadi": {
+  "lat": 19.230893,
+  "lng": 72.848221,
+  "precision": "area"
+ },
+ "ando-ki-taazgi-ic-colony": {
+  "lat": 19.230854,
+  "lng": 72.848182,
+  "precision": "area"
+ },
+ "mumbadevi-jalebiwala-jambli-gali": {
+  "lat": 19.230065,
+  "lng": 72.847393,
+  "precision": "area"
+ },
+ "surbhi-sweets-and-snacks-borivali-east": {
+  "lat": 19.22699,
+  "lng": 72.862203,
+  "precision": "area"
+ },
+ "m1": {
+  "lat": 19.196159,
+  "lng": 72.824067,
+  "precision": "road"
+ },
+ "m2": {
+  "lat": 19.184444,
+  "lng": 72.826827,
+  "precision": "road"
+ },
+ "k2": {
+  "lat": 19.198601,
+  "lng": 72.83321,
+  "precision": "road"
+ },
+ "k3": {
+  "lat": 19.19862,
+  "lng": 72.833229,
+  "precision": "road"
+ },
+ "b1": {
+  "lat": 19.230695,
+  "lng": 72.848023,
+  "precision": "area"
+ },
+ "b2": {
+  "lat": 19.230788,
+  "lng": 72.848116,
+  "precision": "area"
+ },
+ "b3": {
+  "lat": 19.230881,
+  "lng": 72.848209,
+  "precision": "area"
+ }
+}

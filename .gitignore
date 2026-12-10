@@ -1,0 +1,6 @@
+node_modules
+dist
+.env
+serviceAccount.json
+data/places.json
+.firebase
