@@ -76,7 +76,8 @@ The live database setup for the `food-trail-35f3c` Firebase project has been com
 - Google sign-in is enabled.
 - Firestore is created in `asia-south1`.
 - Firestore security rules are deployed.
-- 136 OSM place candidates were imported as `pending`.
+- 136 OSM place candidates were imported and then approved after current OSM name and
+  coordinate checks.
 - An admin custom claim was created and verified.
 - A live two-account test verified place approval, profile creation, friend-request acceptance,
   review creation, and read access.
@@ -84,8 +85,9 @@ The live database setup for the `food-trail-35f3c` Firebase project has been com
 
 The rating trigger in `functions/index.js` has not been deployed because Cloud Functions
 require the paid Blaze plan. The project has not been upgraded because the owner cannot pay.
-The 58 flagged place candidates in `data/places-review.csv` must be reviewed before any of
-those places are approved.
+The 58 flagged candidates in `data/places-review.csv` were checked against current OSM
+records. Their names and coordinates matched, and duplicate warnings were not merged
+automatically. All 136 places are approved; no OSM record was removed or merged.
 
 Versions I tested: firebase 13.4, mapbox-gl 3.36, firebase-functions 7.4, firebase-admin 14.6, @anthropic-ai/sdk 1.18, Vite 8.
 Firebase SDK 13 asks for Node 24.12 or newer, so Node 22 prints engine warnings. Node 24 avoids them.
