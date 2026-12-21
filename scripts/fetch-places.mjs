@@ -23,7 +23,12 @@ const out = [];
 for (const [area, box] of Object.entries(AREAS)) {
   const res = await fetch(ENDPOINT, { method: 'POST', body: new URLSearchParams({ data: query(box) }) });
   if (!res.ok) throw new Error(`${area}: HTTP ${res.status}`);
-  const { elements } = await res.json();
+  const payload = await res.json();
+  if (payload.error) throw new Error(`${area}: Overpass API error: ${payload.error}`);
+  if (!Array.isArray(payload.elements)) {
+    throw new Error(`${area}: Overpass response did not contain an elements array.`);
+  }
+  const { elements } = payload;
   for (const el of elements) {
     const t = el.tags, lat = el.lat ?? el.center?.lat, lng = el.lon ?? el.center?.lon;
     if (!t?.name || lat == null) continue;

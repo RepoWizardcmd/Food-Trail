@@ -6,5 +6,10 @@
   },
   "firestore": { "rules": "firestore.rules" },
   "storage": { "rules": "storage.rules" },
-  "functions": [{ "source": "functions", "codebase": "default" }]
+  "functions": [{ "source": "functions", "codebase": "default" }],
+  "emulators": {
+    "firestore": { "port": 8080 },
+    "ui": { "enabled": false },
+    "singleProjectMode": true
+  }
 }
