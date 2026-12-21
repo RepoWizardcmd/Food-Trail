@@ -4,3 +4,7 @@ dist
 serviceAccount.json
 data/places.json
 .firebase
+firebase-debug.log
+firestore-debug.log
+__pycache__/
+*.py[cod]

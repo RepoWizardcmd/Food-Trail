@@ -1,39 +1,221 @@
 rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
-    function signedIn() { return request.auth != null; }
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    function isAdmin() {
+      return signedIn()
+        && 'admin' in request.auth.token
+        && request.auth.token.admin == true;
+    }
+
+    function validUsername(username) {
+      return username is string && username.matches('^[a-z0-9_]{3,20}$');
+    }
+
+    function validPublicProfile(data) {
+      return data.keys().hasAll(['name', 'username', 'photoUrl', 'area', 'createdAt'])
+        && data.keys().hasOnly(['name', 'username', 'photoUrl', 'area', 'createdAt'])
+        && data.name is string && data.name.size() > 0 && data.name.size() <= 80
+        && validUsername(data.username)
+        && data.photoUrl is string && data.photoUrl.size() <= 2048
+        && data.area is string && data.area.size() <= 80
+        && data.createdAt is timestamp;
+    }
+
+    function usernameReservedFor(username, uid) {
+      return existsAfter(/databases/$(database)/documents/usernames/$(username))
+        && getAfter(/databases/$(database)/documents/usernames/$(username)).data.uid == uid;
+    }
+
+    function approvedPlace(placeId) {
+      return exists(/databases/$(database)/documents/places/$(placeId))
+        && get(/databases/$(database)/documents/places/$(placeId)).data.status == 'approved';
+    }
+
+    function validReview(data) {
+      return data.keys().hasAll([
+          'userId', 'placeId', 'dish', 'photoUrl', 'stars', 'review', 'price', 'createdAt'
+        ])
+        && data.keys().hasOnly([
+          'userId', 'placeId', 'dish', 'photoUrl', 'stars', 'review', 'price', 'createdAt'
+        ])
+        && data.userId is string
+        && data.placeId is string
+        && data.dish is string && data.dish.size() > 0 && data.dish.size() <= 80
+        && data.photoUrl is string && data.photoUrl.matches('^https://.+')
+        && data.stars is int && data.stars >= 1 && data.stars <= 5
+        && data.review is string && data.review.size() <= 2000
+        && data.price is number && data.price >= 0
+        && data.createdAt is timestamp
+        && approvedPlace(data.placeId);
+    }
+
+    function acceptedRequestBetween(uid, friendUid) {
+      return (
+          existsAfter(/databases/$(database)/documents/friendRequests/$(uid + '_' + friendUid))
+          && getAfter(/databases/$(database)/documents/friendRequests/$(uid + '_' + friendUid)).data.status == 'accepted'
+        ) || (
+          existsAfter(/databases/$(database)/documents/friendRequests/$(friendUid + '_' + uid))
+          && getAfter(/databases/$(database)/documents/friendRequests/$(friendUid + '_' + uid)).data.status == 'accepted'
+        );
+    }
 
     match /users/{uid} {
       allow read: if signedIn();
-      allow write: if request.auth.uid == uid;
+      allow create: if signedIn()
+        && request.auth.uid == uid
+        && validPublicProfile(request.resource.data)
+        && usernameReservedFor(request.resource.data.username, uid);
+      allow update: if signedIn()
+        && request.auth.uid == uid
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['name', 'photoUrl', 'area'])
+        && request.resource.data.username == resource.data.username
+        && request.resource.data.createdAt == resource.data.createdAt
+        && validPublicProfile(request.resource.data);
+      allow delete: if false;
+
+      match /friends/{friendUid} {
+        allow read: if signedIn() && request.auth.uid in [uid, friendUid];
+        allow create: if signedIn()
+          && friendUid != uid
+          && request.auth.uid in [uid, friendUid]
+          && acceptedRequestBetween(uid, friendUid)
+          && request.resource.data.keys().hasOnly(['since'])
+          && request.resource.data.since is timestamp;
+        allow update: if false;
+        allow delete: if signedIn() && request.auth.uid in [uid, friendUid];
+      }
     }
 
-    match /follows/{id} {
+    match /usernames/{username} {
       allow read: if signedIn();
-      allow create: if request.resource.data.follower == request.auth.uid
-                    && id == request.auth.uid + '_' + request.resource.data.following;
-      allow delete: if resource.data.follower == request.auth.uid;
+      allow create: if signedIn()
+        && validUsername(username)
+        && request.resource.data.keys().hasAll(['uid', 'createdAt'])
+        && request.resource.data.keys().hasOnly(['uid', 'createdAt'])
+        && request.resource.data.uid == request.auth.uid
+        && request.resource.data.createdAt is timestamp;
+      allow update: if false;
+      allow delete: if signedIn() && resource.data.uid == request.auth.uid;
     }
 
     match /places/{placeId} {
-      allow read, create: if signedIn();
-      allow update: if signedIn()
-        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['ratingSum', 'ratingCount', 'priceSum']);
+      allow read: if signedIn();
+      allow create: if signedIn()
+        && request.resource.data.keys().hasAll([
+          'name', 'area', 'city', 'address', 'lat', 'lng', 'dishes', 'priceRange',
+          'addedBy', 'status', 'ratingSum', 'avgStars', 'reviewCount', 'createdAt'
+        ])
+        && request.resource.data.keys().hasOnly([
+          'name', 'area', 'city', 'address', 'lat', 'lng', 'dishes', 'priceRange',
+          'addedBy', 'status', 'ratingSum', 'avgStars', 'reviewCount', 'createdAt',
+          'source', 'kind', 'cuisine', 'vegetarian'
+        ])
+        && request.resource.data.name is string
+        && request.resource.data.name.size() > 0
+        && request.resource.data.name.size() <= 160
+        && request.resource.data.area is string
+        && request.resource.data.city is string
+        && request.resource.data.address is string
+        && request.resource.data.lat is number
+        && request.resource.data.lat >= -90
+        && request.resource.data.lat <= 90
+        && request.resource.data.lng is number
+        && request.resource.data.lng >= -180
+        && request.resource.data.lng <= 180
+        && request.resource.data.dishes is list
+        && request.resource.data.dishes.size() <= 50
+        && request.resource.data.priceRange is string
+        && request.resource.data.addedBy == request.auth.uid
+        && request.resource.data.status == 'pending'
+        && request.resource.data.ratingSum == 0
+        && request.resource.data.avgStars == 0
+        && request.resource.data.reviewCount == 0
+        && request.resource.data.createdAt is timestamp;
+      allow update: if isAdmin()
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status'])
+        && resource.data.status == 'pending'
+        && request.resource.data.status in ['approved', 'rejected'];
+      allow delete: if isAdmin() && resource.data.status != 'approved';
     }
 
     match /posts/{postId} {
       allow read: if signedIn();
-      allow create: if request.resource.data.uid == request.auth.uid
-                    && request.resource.data.stars in [1, 2, 3, 4, 5]
-                    && request.resource.data.price >= 0;
+      allow create: if signedIn()
+        && request.resource.data.userId == request.auth.uid
+        && validReview(request.resource.data);
       allow update: if signedIn()
-        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['reactions', 'helpful']);
-      allow delete: if resource.data.uid == request.auth.uid;
+        && resource.data.userId == request.auth.uid
+        && request.resource.data.userId == resource.data.userId
+        && request.resource.data.placeId == resource.data.placeId
+        && request.resource.data.createdAt == resource.data.createdAt
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly([
+          'dish', 'photoUrl', 'stars', 'review', 'price'
+        ])
+        && validReview(request.resource.data);
+      allow delete: if signedIn() && resource.data.userId == request.auth.uid;
 
-      match /{sub}/{uid} { // reactions and helpful votes: one doc per user
+      match /reactions/{uid} {
         allow read: if signedIn();
-        allow write: if request.auth.uid == uid;
+        allow create: if signedIn()
+          && request.auth.uid == uid
+          && exists(/databases/$(database)/documents/posts/$(postId))
+          && request.resource.data.keys().hasAll(['type', 'createdAt'])
+          && request.resource.data.keys().hasOnly(['type', 'createdAt'])
+          && request.resource.data.type in ['yum', 'fire', 'wow']
+          && request.resource.data.createdAt is timestamp;
+        allow update: if signedIn()
+          && request.auth.uid == uid
+          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['type'])
+          && request.resource.data.type in ['yum', 'fire', 'wow'];
+        allow delete: if signedIn() && request.auth.uid == uid;
       }
+
+      match /helpful/{uid} {
+        allow read: if signedIn();
+        allow create: if signedIn()
+          && request.auth.uid == uid
+          && exists(/databases/$(database)/documents/posts/$(postId))
+          && request.resource.data.keys().hasOnly(['createdAt'])
+          && request.resource.data.createdAt is timestamp;
+        allow update: if false;
+        allow delete: if signedIn() && request.auth.uid == uid;
+      }
+    }
+
+    match /friendRequests/{requestId} {
+      allow get: if signedIn() && (
+        resource == null
+        || request.auth.uid in [resource.data.from, resource.data.to]
+      );
+      allow list: if signedIn()
+        && request.auth.uid in [resource.data.from, resource.data.to];
+      allow create: if signedIn()
+        && request.resource.data.keys().hasAll(['from', 'to', 'status', 'createdAt'])
+        && request.resource.data.keys().hasOnly(['from', 'to', 'status', 'createdAt'])
+        && request.resource.data.from == request.auth.uid
+        && request.resource.data.to is string
+        && request.resource.data.to != request.auth.uid
+        && requestId == request.resource.data.from + '_' + request.resource.data.to
+        && request.resource.data.status == 'pending'
+        && request.resource.data.createdAt is timestamp
+        && exists(/databases/$(database)/documents/users/$(request.resource.data.to))
+        && !exists(/databases/$(database)/documents/friendRequests/$(request.resource.data.to + '_' + request.resource.data.from))
+        && !exists(/databases/$(database)/documents/users/$(request.resource.data.from)/friends/$(request.resource.data.to))
+        && !exists(/databases/$(database)/documents/users/$(request.resource.data.to)/friends/$(request.resource.data.from));
+      allow update: if signedIn()
+        && request.auth.uid == resource.data.to
+        && resource.data.status == 'pending'
+        && request.resource.data.from == resource.data.from
+        && request.resource.data.to == resource.data.to
+        && request.resource.data.createdAt == resource.data.createdAt
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status'])
+        && request.resource.data.status in ['accepted', 'rejected'];
+      allow delete: if signedIn()
+        && request.auth.uid in [resource.data.from, resource.data.to];
     }
   }
 }
