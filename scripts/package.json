@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "mapbox-gl": "^3.36.1",
+    "node": "^26.14.0"
+  }
+}

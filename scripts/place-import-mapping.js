@@ -1,5 +1,5 @@
 const PLACE_STATUSES = new Set(['pending', 'approved', 'rejected']);
-const OSM_ID = /^osm-[nwr]\d+$/;
+const OSM_ID = /^(osm-[nwr]\d+|ig-[a-z0-9-]+)$/;
 
 function validateSourcePlace(place) {
   if (!place || typeof place !== 'object' || Array.isArray(place)) {
