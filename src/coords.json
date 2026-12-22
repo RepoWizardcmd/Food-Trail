@@ -1,4 +1,1014 @@
 {
+ "aarons-bake-n-brew-house": {
+  "lat": 19.184621,
+  "lng": 72.827005,
+  "precision": "road"
+ },
+ "arsalans-shawarma-king": {
+  "lat": 19.186254,
+  "lng": 72.848126,
+  "precision": "area"
+ },
+ "bella": {
+  "lat": 19.186002,
+  "lng": 72.836581,
+  "precision": "area"
+ },
+ "benne-podi": {
+  "lat": 19.187937,
+  "lng": 72.849809,
+  "precision": "area"
+ },
+ "beyond-wine-dine": {
+  "lat": 19.186992,
+  "lng": 72.848864,
+  "precision": "area"
+ },
+ "bharat-family-bar": {
+  "lat": 19.187247,
+  "lng": 72.849119,
+  "precision": "area"
+ },
+ "bohiba": {
+  "lat": 19.187631,
+  "lng": 72.849503,
+  "precision": "area"
+ },
+ "bread-lab-bakehouse-cafe": {
+  "lat": 19.183908,
+  "lng": 72.834487,
+  "precision": "area"
+ },
+ "brownie-cottage": {
+  "lat": 19.18551,
+  "lng": 72.847382,
+  "precision": "area"
+ },
+ "brunch-n-munch": {
+  "lat": 19.186143,
+  "lng": 72.848015,
+  "precision": "area"
+ },
+ "cafe-delhi-heights": {
+  "lat": 19.184811,
+  "lng": 72.83539,
+  "precision": "area"
+ },
+ "carters-blue": {
+  "lat": 19.185555,
+  "lng": 72.847427,
+  "precision": "area"
+ },
+ "chef-james-kitchen": {
+  "lat": 19.186056,
+  "lng": 72.836635,
+  "precision": "area"
+ },
+ "chholay": {
+  "lat": 19.187214,
+  "lng": 72.849086,
+  "precision": "area"
+ },
+ "chilli-n-chutney": {
+  "lat": 19.184031,
+  "lng": 72.83461,
+  "precision": "area"
+ },
+ "chimichurri-x-poptates": {
+  "lat": 19.184565,
+  "lng": 72.835144,
+  "precision": "area"
+ },
+ "colins-cafe": {
+  "lat": 19.18761,
+  "lng": 72.849482,
+  "precision": "area"
+ },
+ "copper-chimney": {
+  "lat": 19.186719,
+  "lng": 72.848591,
+  "precision": "area"
+ },
+ "cremure": {
+  "lat": 19.185891,
+  "lng": 72.847763,
+  "precision": "area"
+ },
+ "daromas-coffee": {
+  "lat": 19.185618,
+  "lng": 72.84749,
+  "precision": "area"
+ },
+ "dakshin-bar": {
+  "lat": 19.186884,
+  "lng": 72.848756,
+  "precision": "area"
+ },
+ "dessert-therapy": {
+  "lat": 19.186872,
+  "lng": 72.848744,
+  "precision": "area"
+ },
+ "fingerprint-kitchen-bar": {
+  "lat": 19.186971,
+  "lng": 72.848843,
+  "precision": "area"
+ },
+ "fir-milenge-by-payal-thakkar": {
+  "lat": 19.186152,
+  "lng": 72.848024,
+  "precision": "area"
+ },
+ "francos": {
+  "lat": 19.185708,
+  "lng": 72.84758,
+  "precision": "area"
+ },
+ "glass-house-lounge": {
+  "lat": 19.18767,
+  "lng": 72.849542,
+  "precision": "area"
+ },
+ "goan-cart": {
+  "lat": 19.184437,
+  "lng": 72.826821,
+  "precision": "road"
+ },
+ "golden-delicacy": {
+  "lat": 19.187436,
+  "lng": 72.849308,
+  "precision": "area"
+ },
+ "green-tadka": {
+  "lat": 19.187901,
+  "lng": 72.849773,
+  "precision": "area"
+ },
+ "greens": {
+  "lat": 19.187406,
+  "lng": 72.849278,
+  "precision": "area"
+ },
+ "hotel-shree-devi": {
+  "lat": 19.186293,
+  "lng": 72.836872,
+  "precision": "area"
+ },
+ "hundo": {
+  "lat": 19.186146,
+  "lng": 72.848018,
+  "precision": "area"
+ },
+ "hunky-dory": {
+  "lat": 19.188174,
+  "lng": 72.850046,
+  "precision": "area"
+ },
+ "jimis-burger": {
+  "lat": 19.186224,
+  "lng": 72.848096,
+  "precision": "area"
+ },
+ "joeys-pizza": {
+  "lat": 19.187319,
+  "lng": 72.849191,
+  "precision": "area"
+ },
+ "k-bhagat-tarachand": {
+  "lat": 19.18659,
+  "lng": 72.837169,
+  "precision": "area"
+ },
+ "kake-da-hotel": {
+  "lat": 19.185267,
+  "lng": 72.847139,
+  "precision": "area"
+ },
+ "kamats-legacy": {
+  "lat": 19.187751,
+  "lng": 72.849623,
+  "precision": "area"
+ },
+ "krave-korner": {
+  "lat": 19.185124,
+  "lng": 72.835701,
+  "precision": "road"
+ },
+ "kung-thai": {
+  "lat": 19.179137,
+  "lng": 72.835605,
+  "precision": "road"
+ },
+ "lil-gamby-x-hungry-kong": {
+  "lat": 19.185687,
+  "lng": 72.836266,
+  "precision": "area"
+ },
+ "m-m-mithaiwala": {
+  "lat": 19.185561,
+  "lng": 72.847433,
+  "precision": "area"
+ },
+ "mainland-china": {
+  "lat": 19.185756,
+  "lng": 72.847628,
+  "precision": "area"
+ },
+ "malad-social": {
+  "lat": 19.186281,
+  "lng": 72.848153,
+  "precision": "area"
+ },
+ "mangoos": {
+  "lat": 19.187436,
+  "lng": 72.849308,
+  "precision": "area"
+ },
+ "merry-morsels": {
+  "lat": 19.184242,
+  "lng": 72.826626,
+  "precision": "road"
+ },
+ "merwans-cakes-stop": {
+  "lat": 19.185894,
+  "lng": 72.847766,
+  "precision": "area"
+ },
+ "morbi-malad": {
+  "lat": 19.185783,
+  "lng": 72.847655,
+  "precision": "area"
+ },
+ "morya-fast-food": {
+  "lat": 19.188219,
+  "lng": 72.846815,
+  "precision": "road"
+ },
+ "nashtapur": {
+  "lat": 19.187598,
+  "lng": 72.84947,
+  "precision": "area"
+ },
+ "novsaan": {
+  "lat": 19.18671,
+  "lng": 72.848582,
+  "precision": "area"
+ },
+ "ocean-kitchen": {
+  "lat": 19.186287,
+  "lng": 72.848159,
+  "precision": "area"
+ },
+ "persia-darbar": {
+  "lat": 19.187127,
+  "lng": 72.848999,
+  "precision": "area"
+ },
+ "pinto-sando": {
+  "lat": 19.184683,
+  "lng": 72.827067,
+  "precision": "road"
+ },
+ "pop-tates-malad": {
+  "lat": 19.186809,
+  "lng": 72.848681,
+  "precision": "area"
+ },
+ "pranavs-franky": {
+  "lat": 19.184818,
+  "lng": 72.834169,
+  "precision": "road"
+ },
+ "protein-chef-cafe": {
+  "lat": 19.188096,
+  "lng": 72.849968,
+  "precision": "area"
+ },
+ "queen-margheritas": {
+  "lat": 19.185444,
+  "lng": 72.847316,
+  "precision": "area"
+ },
+ "radio-bar": {
+  "lat": 19.186299,
+  "lng": 72.848171,
+  "precision": "area"
+ },
+ "ramsukh-bhelpuri": {
+  "lat": 19.186161,
+  "lng": 72.83674,
+  "precision": "area"
+ },
+ "richies": {
+  "lat": 19.186653,
+  "lng": 72.848525,
+  "precision": "area"
+ },
+ "roops-north-east-momos": {
+  "lat": 19.183983,
+  "lng": 72.834562,
+  "precision": "area"
+ },
+ "samvene-the-bagel-cafe": {
+  "lat": 19.185489,
+  "lng": 72.847361,
+  "precision": "area"
+ },
+ "sangwans-chole-kulche": {
+  "lat": 19.18556,
+  "lng": 72.855859,
+  "precision": "area"
+ },
+ "santosham": {
+  "lat": 19.190895,
+  "lng": 72.832745,
+  "precision": "road"
+ },
+ "sernyaa": {
+  "lat": 19.187421,
+  "lng": 72.849293,
+  "precision": "area"
+ },
+ "shree-gomateshwara-bhavan": {
+  "lat": 19.184532,
+  "lng": 72.826915,
+  "precision": "road"
+ },
+ "shri-balaji": {
+  "lat": 19.185045,
+  "lng": 72.834395,
+  "precision": "road"
+ },
+ "sigree-global-grill": {
+  "lat": 19.185942,
+  "lng": 72.847814,
+  "precision": "area"
+ },
+ "soon-li": {
+  "lat": 19.185825,
+  "lng": 72.847697,
+  "precision": "area"
+ },
+ "sora-cafe": {
+  "lat": 19.186743,
+  "lng": 72.837322,
+  "precision": "area"
+ },
+ "south-dilli": {
+  "lat": 19.17909,
+  "lng": 72.835558,
+  "precision": "road"
+ },
+ "sozo-izakaya": {
+  "lat": 19.185213,
+  "lng": 72.835451,
+  "precision": "road"
+ },
+ "sri-sainath": {
+  "lat": 19.187985,
+  "lng": 72.846582,
+  "precision": "road"
+ },
+ "stacks-racks": {
+  "lat": 19.18584,
+  "lng": 72.847712,
+  "precision": "area"
+ },
+ "stir-fry-grill": {
+  "lat": 19.187541,
+  "lng": 72.849413,
+  "precision": "area"
+ },
+ "the-burrow-cafe": {
+  "lat": 19.186293,
+  "lng": 72.848165,
+  "precision": "area"
+ },
+ "the-food-studio": {
+  "lat": 19.186851,
+  "lng": 72.848723,
+  "precision": "area"
+ },
+ "the-game-ranch": {
+  "lat": 19.187271,
+  "lng": 72.849143,
+  "precision": "area"
+ },
+ "the-mukbang-cafe": {
+  "lat": 19.184968,
+  "lng": 72.835206,
+  "precision": "road"
+ },
+ "the-munch-box": {
+  "lat": 19.186317,
+  "lng": 72.836896,
+  "precision": "area"
+ },
+ "udupis-cafe": {
+  "lat": 19.185299,
+  "lng": 72.835876,
+  "precision": "road"
+ },
+ "uncles-kitchen": {
+  "lat": 19.184726,
+  "lng": 72.827109,
+  "precision": "road"
+ },
+ "unscrptd": {
+  "lat": 19.188153,
+  "lng": 72.850025,
+  "precision": "area"
+ },
+ "vinay-maggi": {
+  "lat": 19.18506,
+  "lng": 72.83441,
+  "precision": "road"
+ },
+ "vivek-vada-pav": {
+  "lat": 19.186505,
+  "lng": 72.856804,
+  "precision": "area"
+ },
+ "warehouse": {
+  "lat": 19.186941,
+  "lng": 72.848813,
+  "precision": "area"
+ },
+ "wins-smoke-house": {
+  "lat": 19.188042,
+  "lng": 72.849914,
+  "precision": "area"
+ },
+ "woka-woka": {
+  "lat": 19.186552,
+  "lng": 72.848555,
+  "precision": "area"
+ },
+ "ashtamii-bhog": {
+  "lat": 19.198379,
+  "lng": 72.832988,
+  "precision": "road"
+ },
+ "azzurro-greens": {
+  "lat": 19.19846,
+  "lng": 72.833069,
+  "precision": "road"
+ },
+ "bahar-biryani-centre": {
+  "lat": 19.204354,
+  "lng": 72.851981,
+  "precision": "area"
+ },
+ "balora-restaurant": {
+  "lat": 19.205462,
+  "lng": 72.839858,
+  "precision": "road"
+ },
+ "banana-leaf": {
+  "lat": 19.205315,
+  "lng": 72.839711,
+  "precision": "road"
+ },
+ "banjos-the-food-chain": {
+  "lat": 19.203685,
+  "lng": 72.851312,
+  "precision": "area"
+ },
+ "best-borivali-faluda-kulfi-malai-center": {
+  "lat": 19.198434,
+  "lng": 72.833043,
+  "precision": "road"
+ },
+ "bombay-shake-co": {
+  "lat": 19.198883,
+  "lng": 72.85526,
+  "precision": "road"
+ },
+ "cafe-east-asia": {
+  "lat": 19.205325,
+  "lng": 72.839723,
+  "precision": "area"
+ },
+ "classic-cravings": {
+  "lat": 19.205783,
+  "lng": 72.852786,
+  "precision": "area"
+ },
+ "crave-junction": {
+  "lat": 19.204609,
+  "lng": 72.852236,
+  "precision": "area"
+ },
+ "creamillaa": {
+  "lat": 19.195282,
+  "lng": 72.875,
+  "precision": "road"
+ },
+ "delior": {
+  "lat": 19.198773,
+  "lng": 72.833382,
+  "precision": "road"
+ },
+ "dfc-korean-point": {
+  "lat": 19.198767,
+  "lng": 72.833376,
+  "precision": "road"
+ },
+ "dim-sum-che": {
+  "lat": 19.198399,
+  "lng": 72.833008,
+  "precision": "road"
+ },
+ "dmw-pan-asian": {
+  "lat": 19.204644,
+  "lng": 72.839042,
+  "precision": "area"
+ },
+ "dosti-adda": {
+  "lat": 19.198264,
+  "lng": 72.880945,
+  "precision": "road"
+ },
+ "five-palm": {
+  "lat": 19.203826,
+  "lng": 72.851453,
+  "precision": "area"
+ },
+ "gen-z-socials-aai-shree-khodiyar-katiyawadi-dhaba": {
+  "lat": 19.206027,
+  "lng": 72.840425,
+  "precision": "area"
+ },
+ "jagtap-misal": {
+  "lat": 19.194873,
+  "lng": 72.874591,
+  "precision": "road"
+ },
+ "jain-sweets-bhel-puri-house": {
+  "lat": 19.202647,
+  "lng": 72.850274,
+  "precision": "area"
+ },
+ "just-go-momos": {
+  "lat": 19.195337,
+  "lng": 72.875055,
+  "precision": "road"
+ },
+ "k-town": {
+  "lat": 19.198469,
+  "lng": 72.833078,
+  "precision": "road"
+ },
+ "la-joie": {
+  "lat": 19.198466,
+  "lng": 72.833075,
+  "precision": "road"
+ },
+ "magari": {
+  "lat": 19.203706,
+  "lng": 72.851333,
+  "precision": "area"
+ },
+ "masala-mavens": {
+  "lat": 19.19853,
+  "lng": 72.833139,
+  "precision": "road"
+ },
+ "oye-teri-kulcha-culture": {
+  "lat": 19.198583,
+  "lng": 72.833192,
+  "precision": "road"
+ },
+ "papillon-veg-dining-bar": {
+  "lat": 19.204707,
+  "lng": 72.839105,
+  "precision": "area"
+ },
+ "peh-pooja-special-pav-bhaji-pulav": {
+  "lat": 19.198785,
+  "lng": 72.833394,
+  "precision": "road"
+ },
+ "pizza-neo": {
+  "lat": 19.199226,
+  "lng": 72.855602,
+  "precision": "road"
+ },
+ "porvai": {
+  "lat": 19.205078,
+  "lng": 72.852081,
+  "precision": "area"
+ },
+ "radhe-krishna-fast-food": {
+  "lat": 19.198547,
+  "lng": 72.833157,
+  "precision": "road"
+ },
+ "rahe-fruit-shot": {
+  "lat": 19.203757,
+  "lng": 72.851384,
+  "precision": "area"
+ },
+ "rizz": {
+  "lat": 19.204324,
+  "lng": 72.851951,
+  "precision": "area"
+ },
+ "rolls-on-coals": {
+  "lat": 19.204762,
+  "lng": 72.852389,
+  "precision": "area"
+ },
+ "s-mani-dosa-wala": {
+  "lat": 19.198688,
+  "lng": 72.833297,
+  "precision": "road"
+ },
+ "saishas-kitchen": {
+  "lat": 19.195348,
+  "lng": 72.875066,
+  "precision": "road"
+ },
+ "savoryy-kitchen": {
+  "lat": 19.19517,
+  "lng": 72.874887,
+  "precision": "road"
+ },
+ "sawant-vada-pav": {
+  "lat": 19.195066,
+  "lng": 72.874784,
+  "precision": "road"
+ },
+ "slow-cafe": {
+  "lat": 19.19884,
+  "lng": 72.833449,
+  "precision": "road"
+ },
+ "south-tiffin-house": {
+  "lat": 19.214061,
+  "lng": 72.837364,
+  "precision": "road"
+ },
+ "ss-wink-lounge-bar-kitchen": {
+  "lat": 19.205497,
+  "lng": 72.853124,
+  "precision": "area"
+ },
+ "sugar-n-sparkle": {
+  "lat": 19.205883,
+  "lng": 72.840281,
+  "precision": "area"
+ },
+ "sure-maa": {
+  "lat": 19.198324,
+  "lng": 72.832933,
+  "precision": "road"
+ },
+ "swaad-global-dining-bar": {
+  "lat": 19.203925,
+  "lng": 72.851552,
+  "precision": "area"
+ },
+ "swagat-pav-patties": {
+  "lat": 19.205479,
+  "lng": 72.839874,
+  "precision": "road"
+ },
+ "tacolini-mexican-italian-fusion": {
+  "lat": 19.200944,
+  "lng": 72.842472,
+  "precision": "road"
+ },
+ "tales-tables": {
+  "lat": 19.200541,
+  "lng": 72.842293,
+  "precision": "road"
+ },
+ "tea-pea-cafe": {
+  "lat": 19.204744,
+  "lng": 72.852371,
+  "precision": "area"
+ },
+ "the-jungle-juice": {
+  "lat": 19.198488,
+  "lng": 72.833097,
+  "precision": "road"
+ },
+ "videsi-locha": {
+  "lat": 19.204161,
+  "lng": 72.838559,
+  "precision": "area"
+ },
+ "welcome-fast-food": {
+  "lat": 19.205485,
+  "lng": 72.853112,
+  "precision": "area"
+ },
+ "aahara-by-south-tiffin-house": {
+  "lat": 19.228153,
+  "lng": 72.856451,
+  "precision": "area"
+ },
+ "aai-shree-khodiyar-kathiyawadi-dhaba": {
+  "lat": 19.229806,
+  "lng": 72.858104,
+  "precision": "area"
+ },
+ "aamchi-misal": {
+  "lat": 19.229943,
+  "lng": 72.847268,
+  "precision": "road"
+ },
+ "achija-veg-restaurant": {
+  "lat": 19.22938,
+  "lng": 72.857678,
+  "precision": "area"
+ },
+ "authentic-kitchen-cafe": {
+  "lat": 19.230047,
+  "lng": 72.847373,
+  "precision": "road"
+ },
+ "balaji-99-variety-dosa": {
+  "lat": 19.228,
+  "lng": 72.856298,
+  "precision": "area"
+ },
+ "banana-leaf-restaurant": {
+  "lat": 19.230415,
+  "lng": 72.858713,
+  "precision": "area"
+ },
+ "barista-coffee": {
+  "lat": 19.230262,
+  "lng": 72.85856,
+  "precision": "area"
+ },
+ "bhajiyawala-co": {
+  "lat": 19.227667,
+  "lng": 72.855965,
+  "precision": "area"
+ },
+ "blabber-all-day": {
+  "lat": 19.228774,
+  "lng": 72.857072,
+  "precision": "area"
+ },
+ "bo-reverie": {
+  "lat": 19.2288,
+  "lng": 72.857095,
+  "precision": "road"
+ },
+ "bombay-sweet-shop": {
+  "lat": 19.229683,
+  "lng": 72.847008,
+  "precision": "road"
+ },
+ "borivali-choppati-vibes": {
+  "lat": 19.229871,
+  "lng": 72.847196,
+  "precision": "road"
+ },
+ "burma-burma": {
+  "lat": 19.229224,
+  "lng": 72.857522,
+  "precision": "area"
+ },
+ "bustle-at-the-rooftop": {
+  "lat": 19.228354,
+  "lng": 72.856652,
+  "precision": "area"
+ },
+ "cafe-pibatie": {
+  "lat": 19.229755,
+  "lng": 72.858053,
+  "precision": "area"
+ },
+ "celebration-365": {
+  "lat": 19.230056,
+  "lng": 72.847382,
+  "precision": "road"
+ },
+ "cycle-dosa-wala-of-borivali": {
+  "lat": 19.229868,
+  "lng": 72.847193,
+  "precision": "road"
+ },
+ "downtown-29": {
+  "lat": 19.230129,
+  "lng": 72.874102,
+  "precision": "road"
+ },
+ "east-asia-multi-cuisine": {
+  "lat": 19.227748,
+  "lng": 72.856046,
+  "precision": "area"
+ },
+ "estro": {
+  "lat": 19.229521,
+  "lng": 72.846847,
+  "precision": "road"
+ },
+ "golden-delicacy-borivali": {
+  "lat": 19.227802,
+  "lng": 72.8561,
+  "precision": "area"
+ },
+ "hira-sandwich": {
+  "lat": 19.22027,
+  "lng": 72.850885,
+  "precision": "road"
+ },
+ "hopleaf-restrobar-and-lounge": {
+  "lat": 19.228816,
+  "lng": 72.857114,
+  "precision": "area"
+ },
+ "hops-kitchen-bar": {
+  "lat": 19.22995,
+  "lng": 72.858248,
+  "precision": "area"
+ },
+ "indya-tales": {
+  "lat": 19.223759,
+  "lng": 72.863487,
+  "precision": "road"
+ },
+ "k-bhagat-tarachand-borivali": {
+  "lat": 19.228558,
+  "lng": 72.856856,
+  "precision": "area"
+ },
+ "ks-charcoal": {
+  "lat": 19.230373,
+  "lng": 72.858671,
+  "precision": "area"
+ },
+ "kaffeine-cafe-kitchen": {
+  "lat": 19.22972,
+  "lng": 72.847045,
+  "precision": "road"
+ },
+ "kailash-parbat": {
+  "lat": 19.231283,
+  "lng": 72.840751,
+  "precision": "road"
+ },
+ "khau-gully": {
+  "lat": 19.228582,
+  "lng": 72.85688,
+  "precision": "area"
+ },
+ "landmark-restaurant": {
+  "lat": 19.230061,
+  "lng": 72.858359,
+  "precision": "area"
+ },
+ "maa-anjani-pav-bhaji": {
+  "lat": 19.228711,
+  "lng": 72.857009,
+  "precision": "area"
+ },
+ "maharaja-bhog": {
+  "lat": 19.223653,
+  "lng": 72.863381,
+  "precision": "road"
+ },
+ "malgudi-south-indian-resto-cafe": {
+  "lat": 19.22967,
+  "lng": 72.846995,
+  "precision": "road"
+ },
+ "mangesh-vada-pav": {
+  "lat": 19.229659,
+  "lng": 72.857957,
+  "precision": "area"
+ },
+ "mastee": {
+  "lat": 19.22953,
+  "lng": 72.846855,
+  "precision": "road"
+ },
+ "mayechibhakar": {
+  "lat": 19.228036,
+  "lng": 72.856334,
+  "precision": "area"
+ },
+ "mh-12-pav-bhaji": {
+  "lat": 19.229595,
+  "lng": 72.84692,
+  "precision": "road"
+ },
+ "mumbai-kebab-co": {
+  "lat": 19.229638,
+  "lng": 72.846964,
+  "precision": "road"
+ },
+ "nuvola-cafe": {
+  "lat": 19.229966,
+  "lng": 72.847292,
+  "precision": "road"
+ },
+ "olive-garden": {
+  "lat": 19.228558,
+  "lng": 72.856856,
+  "precision": "area"
+ },
+ "oota-thindi": {
+  "lat": 19.228537,
+  "lng": 72.856835,
+  "precision": "area"
+ },
+ "oriv": {
+  "lat": 19.229563,
+  "lng": 72.857861,
+  "precision": "area"
+ },
+ "panchayat": {
+  "lat": 19.227676,
+  "lng": 72.855974,
+  "precision": "area"
+ },
+ "pushti-tushti": {
+  "lat": 19.228192,
+  "lng": 72.85649,
+  "precision": "area"
+ },
+ "rasraj-pure-veg": {
+  "lat": 19.23016,
+  "lng": 72.858458,
+  "precision": "area"
+ },
+ "sagar-chinese": {
+  "lat": 19.230517,
+  "lng": 72.858815,
+  "precision": "area"
+ },
+ "sagar-dining-hall": {
+  "lat": 19.058076,
+  "lng": 72.860138,
+  "precision": "area"
+ },
+ "satvam-pure-veg-restaurant": {
+  "lat": 19.228273,
+  "lng": 72.856571,
+  "precision": "area"
+ },
+ "shreeji-malai-gola": {
+  "lat": 19.22953,
+  "lng": 72.857828,
+  "precision": "area"
+ },
+ "shreejis-fusion-kitchen": {
+  "lat": 19.228989,
+  "lng": 72.857284,
+  "precision": "road"
+ },
+ "shri-krishna-super-sandwich": {
+  "lat": 19.229998,
+  "lng": 72.847323,
+  "precision": "road"
+ },
+ "smoke-house-cafe": {
+  "lat": 19.228723,
+  "lng": 72.857021,
+  "precision": "area"
+ },
+ "social": {
+  "lat": 19.223722,
+  "lng": 72.86345,
+  "precision": "road"
+ },
+ "south-tiffin-house-borivali": {
+  "lat": 19.229551,
+  "lng": 72.857849,
+  "precision": "area"
+ },
+ "sozo-izakaya-borivali": {
+  "lat": 19.22971,
+  "lng": 72.858008,
+  "precision": "area"
+ },
+ "tea-pea-cafe-borivali": {
+  "lat": 19.230121,
+  "lng": 72.858419,
+  "precision": "area"
+ },
+ "the-chocolate-heaven": {
+  "lat": 19.229395,
+  "lng": 72.857693,
+  "precision": "area"
+ },
+ "the-villa-exotic": {
+  "lat": 19.229668,
+  "lng": 72.857966,
+  "precision": "area"
+ },
+ "wakenbite-momos": {
+  "lat": 19.229612,
+  "lng": 72.846937,
+  "precision": "road"
+ },
  "malad-east-khau-galli": {
   "lat": 19.187186,
   "lng": 72.857485,
@@ -55,8 +1065,8 @@
   "precision": "area"
  },
  "bala-ka-dhaba": {
-  "lat": 19.195971,
-  "lng": 72.823879,
+  "lat": 19.196005,
+  "lng": 72.826566,
   "precision": "road"
  },
  "aashvi-food-corner": {
@@ -155,8 +1165,8 @@
   "precision": "road"
  },
  "misal-pav-patil-kolhapuri-thakur-village": {
-  "lat": 19.208758,
-  "lng": 72.866636,
+  "lat": 19.195049,
+  "lng": 72.874766,
   "precision": "road"
  },
  "patil-kolhapuri-missal-corner-thakur-complex": {
@@ -220,8 +1230,8 @@
   "precision": "area"
  },
  "pavbhaji-bistro-thakur-village": {
-  "lat": 19.20864,
-  "lng": 72.866518,
+  "lat": 19.19493,
+  "lng": 72.874647,
   "precision": "road"
  },
  "jain-sweet-and-bhelpuri-house-kandivali-west": {
@@ -265,8 +1275,8 @@
   "precision": "area"
  },
  "om-sai-dosa-center-thakur-village": {
-  "lat": 19.20892,
-  "lng": 72.866798,
+  "lat": 19.19521,
+  "lng": 72.874928,
   "precision": "road"
  },
  "om-sai-dosa-centre-jethava-nagar": {
@@ -450,8 +1460,8 @@
   "precision": "area"
  },
  "m1": {
-  "lat": 19.196159,
-  "lng": 72.824067,
+  "lat": 19.196194,
+  "lng": 72.826754,
   "precision": "road"
  },
  "m2": {
